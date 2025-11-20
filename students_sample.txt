@@ -1,0 +1,5 @@
+id | name   | age | grade | marks | gmail
+--------------------------------------------
+2  | vamsi  | 22  | A     | 50    | vamsi@gmail.com
+3  | appi   | 22  | A     | 60    | appi@gmail.com
+4  | pavan  | 25  | B+    | 70    | pavan@gmail.com

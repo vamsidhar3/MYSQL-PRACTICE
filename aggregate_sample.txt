@@ -1,0 +1,8 @@
+total_students
+5
+
+highest_marks
+70
+
+avg_age
+22.4
